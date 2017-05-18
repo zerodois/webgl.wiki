@@ -1,4 +1,3 @@
-# Servidores
 ### Apache
 Para execução total em localhost, foi mencionado a execução do projeto em um servidor. Se você deseja executar o projeto em um Apache2 da vida, você provavelmente já sabe, mas deve mover o projeto até a pasta padrão do apache (geralmente a `/var/www/html/`) e alterar o campo o campo `server` no arquivo `webgl.json` para `localhost` apenas. pois o Apache utiliza a porta padrão `80`.
 
