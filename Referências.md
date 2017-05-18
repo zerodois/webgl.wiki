@@ -1,0 +1,1 @@
+Na fase atual do projeto, apenas os códigos disponíveis no primeiro exemplo do webgl foram utilizados. No decorrer do projeto, provavelmente essa seção de referências vai aumentar bastante :)
