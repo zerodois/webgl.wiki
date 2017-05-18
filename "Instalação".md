@@ -1,4 +1,3 @@
-# "Instalação"
 ### Execução estática
 Como dito anteriormente, o projeto é feito basicamente para rodar em navegador. Sendo assim, para ver o projeto em execução, você pode simplesmente baixar o código através [desse](https://github.com/zerodois/webgl/archive/master.zip) link ou da opção de download do Github.
 
