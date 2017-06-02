@@ -5,3 +5,5 @@ Você ainda executar aquele clone maroto do projeto, com o comando `$ git clone 
 
 ### Execução em localhost
 Como o projeto utiliza modelos 3D salvos em arquivo `.obj`, a leitura desses aquivos é realizada através de requisições a arquivos disponíveis online no próprio repositório do projeto (inception). Para executar o código inteiramente em localhost, você deve jogar o projeto em um servidor web, e acessá-lo a partir da porta de acesso desse servidor. Você deve estar pensando "Meu deus, quanto trabalho", mas muita calma nessa hora porque você vai ver que dá zero trabalho ;) 
+
+Se você já baixou o projeto, deve ter percebido um arquivo chamado "server". Aí que entra o segredo: ele já é um servidor compilado (GO Power!). Sendo assim, adicione permissão de execução a este arquivo com `$ chmod +x server` ou similar, execute-o com um maroto `$ ./server`, e ele automaticamente irá subir um servidor na pasta do projeto na porta :8080. Isso significa que após executá-lo, você pode ir até o navegador, acessar `localhost:8080` e se divertir horrores jogando nosso maravilhoso (ok, ainda não chegou nesse nível) jogo. Que maravilha, não? :D
