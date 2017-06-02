@@ -1,1 +1,3 @@
-Na fase atual do projeto, apenas os códigos disponíveis no primeiro exemplo do webgl foram utilizados. No decorrer do projeto, provavelmente essa seção de referências vai aumentar bastante :)
+No presente momento, o principal referencial utilizado foi a documentação da biblioteca utilizada no projeto, isto é, o Three.js. A documentação conta com vários exemplos da biblioteca, instrui e demonstra aspectos de seu funcionamento e ainda disponibiliza os códigos dos exemplos no Github. É muito amor <3
+
+A documentação encontra-se referenciada está disponível por esse [link](https://threejs.org/docs/) :)
