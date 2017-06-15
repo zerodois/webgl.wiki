@@ -1,3 +1,5 @@
 * [Início](https://github.com/zerodois/webgl/wiki)
-* [Execução](https://github.com/zerodois/webgl/wiki/%22Instala%C3%A7%C3%A3o%22)
-* [Referências](https://github.com/zerodois/webgl/wiki/Refer%C3%AAncias)
+* [Execução](https://github.com/zerodois/webgl/wiki/"Instalação")
+* [Definições](https://github.com/zerodois/webgl/wiki/Definições-do-projeto)
+  * [Curva de Bézier](https://github.com/zerodois/webgl/wiki/Curva-de-Bézier)
+* [Referências](https://github.com/zerodois/webgl/wiki/Referências)
