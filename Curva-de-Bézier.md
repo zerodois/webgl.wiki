@@ -3,4 +3,4 @@ Descrita a partir de funções cúbicas e pontos de controle, a curva de Bézier
 <p align="center">
   <img src="https://raw.githubusercontent.com/zerodois/webgl/master/quadribol.jpg" align="center" height="400">
 </p>
-_ Futuro Gif, exibindo movimento no jogo _
+<i>Futuro Gif, exibindo movimento no jogo</i>
