@@ -10,7 +10,11 @@ Este projeto está em desenvolvimento e tem a proposta de criar um jogo com tem�
 O grupo integrante do projeto é composto por [mim](https://github.com/zerodois) e também pelo [Abner](https://github.com/mistakenn) e esperamos que ao fim do projeto ele esteja muito bacaninha. :)
 
 ## Definições do jogo
-O jogo tem como proposta inicial simular o treino de um apanhador de um time de quadribol. O apanhador possui a exclusiva resposabilidade de apanhar o pomo de ouro, um objeto voador que se move de maneira muito rápida e aleatória (também conhecido como bicho piruleta). Sendo assim você, jogador, controla um apanhador e deve capturá-lo da maneira mais rápida possível. Não existe tempo limite por enquanto, e todos os desenvolvedores (todos os dois) têm interesse em inserir suporte a multiplayer em breve :smile: 
+O jogo tem como proposta inicial simular o treino de um apanhador de um time de quadribol. O apanhador possui a exclusiva resposabilidade de apanhar o pomo de ouro, um objeto voador que se move de maneira muito rápida e aleatória (também conhecido como bicho piruleta).
+
+Sendo assim o jogador controla um apanhador e deve capturar o pomo da maneira mais rápida possível. Não existe tempo limite por enquanto, e todos os desenvolvedores (todos os dois) têm interesse em inserir suporte a multiplayer em breve. :smile: 
 
 ## Controles
-A movimentação atualmente é similar a um FPS, onde o ponteiro do mouse é responsável por controlar a câmera, em primeira pessoa, e a teclas W, S, A e D movem o personagem para frente, trás, esquerda e direita, respectivamente, além do SHIFT, que dá muito mais velocidade quando se movendo para frente. Para controle do voo são utilizadas as teclas ESPAÇO e C, respectivamente para subir e descer. O click direito do mouse levanta a mão do apanhador para que a captura do pomo seja feita.
+A movimentação atualmente é similar a um FPS, onde o ponteiro do mouse é responsável por controlar a câmera, em primeira pessoa, e a teclas W, S, A e D movem o personagem para frente, trás, esquerda e direita, respectivamente, além do SHIFT, que dá muito mais velocidade quando se movendo para frente.
+
+Para controle do voo são utilizadas as teclas ESPAÇO e C, respectivamente para subir e descer, e o clique direito do mouse levanta a mão do apanhador para que a captura do pomo seja feita.
