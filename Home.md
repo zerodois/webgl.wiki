@@ -3,14 +3,14 @@
   <img src="https://raw.githubusercontent.com/zerodois/webgl/master/docs/quadribol.jpg" align="center" height="200">
 </p>
 
-Bem vindo a Wiki do projeto em Quadribol!
+Bem vindo a Wiki do projeto Quadribol!
 
-Este projeto está em desenvolvimento e tem a proposta de criar um jogo com temática quadribol utilizando OpenGL com Javascript, utilizando o WebGL e Three.js.
+Este projeto está em desenvolvimento e tem a proposta de criar um jogo com temática de quadribol utilizando WebGL e Three.js.
 
-O grupo integrante do projeto é composto por [mim](https://github.com/zerodois) e também pelo [Abner](https://github.com/mistakenn) e esperamos que ao fim do projeto o projeto esteja muito bacaninha :)
+O grupo integrante do projeto é composto por [mim](https://github.com/zerodois) e também pelo [Abner](https://github.com/mistakenn) e esperamos que ao fim do projeto ele esteja muito bacaninha. :)
 
 ## Definições do jogo
-O jogo tem como proposta inicial simular o treino de um apanhador em um time de quadribol. O apanhador possui a exclusiva resposabilidade de apanhar o pomo de ouro, um objeto voador que se move de maneira muito rápida e aleatória (também conhecido como bicho piruleta). Sendo assim, você, jogador, controla um apanhador, e deve capturá-lo da maneira mais rápida possível. Não existe tempo limite por enquanto, e todos os desenvolvedores (todos os dois) tem interesse em inserir o suporte a multiplayers em breve :smile: 
+O jogo tem como proposta inicial simular o treino de um apanhador de um time de quadribol. O apanhador possui a exclusiva resposabilidade de apanhar o pomo de ouro, um objeto voador que se move de maneira muito rápida e aleatória (também conhecido como bicho piruleta). Sendo assim você, jogador, controla um apanhador e deve capturá-lo da maneira mais rápida possível. Não existe tempo limite por enquanto, e todos os desenvolvedores (todos os dois) têm interesse em inserir suporte a multiplayer em breve :smile: 
 
 ## Controles
-A movimentação atualmente é similar a um FPS, onde o ponteiro do mouse é responsável por controlar a câmera, e a teclas W, S, A, D movem o personagem para cima, baixo, esquerda e direita, respectivamente. Além de o click direito do mouse levantar a mão do apanhador para que a captura do pomo seja feita da maneira mais maneira possível.
+A movimentação atualmente é similar a um FPS, onde o ponteiro do mouse é responsável por controlar a câmera, em primeira pessoa, e a teclas W, S, A e D movem o personagem para frente, trás, esquerda e direita, respectivamente, além do SHIFT, que dá muito mais velocidade quando se movendo para frente. Para controle do voo são utilizadas as teclas ESPAÇO e C, respectivamente para subir e descer. O click direito do mouse levanta a mão do apanhador para que a captura do pomo seja feita.
