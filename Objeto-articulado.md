@@ -1,4 +1,4 @@
-Para que a captura do pomo de ouro seja realizada efetivamente, além do usuário alcançá-lo, ele deve estender o braço direito de nossa bruxinha para que o pomo seja alcançado. Essa movimentação do braço será realizada de maneira articulada. Sendo que ele acompanhará o movimento do corpo da personagem no decorrer do jogo, e se movimentará indepente dele quando o botão direito do mouse for acionado. Ao levantar o braço, as articulações do braço e tambem sua mão acompanhará o movimento :sunglasses: 
+Para que a captura do pomo de ouro seja realizada, além do jogador alcançá-lo ele deve estender o braço direito da bruxinha e colocá-lo em sua mão. Essa movimentação do braço será realizada de maneira articulada, já que ele acompanhará o movimento do corpo da personagem ao decorrer do jogo, e se movimentará indepente dele quando o botão direito do mouse for acionado, levantando. Durante o levantar do braço será executada uma animação de movimentação de suas articulações. :sunglasses: 
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/zerodois/webgl/master/docs/quadribol.jpg" align="center"><br>
