@@ -21,7 +21,9 @@ app.obj('models/deer')
       obj.position.setX(10)
    })
    .load()
-// OU Compactamente :)
+
+/**** Compactamente ****/
+
 app.obj('models/deer').scale(0.01).before(obj => obj.position.setX(10)).load()
 ```
 
@@ -32,7 +34,9 @@ app.obj('models/wolf').load()
    ...
 */
 app.get('wolf') // retorna o modelo carregado anteriormente (wolf.obj)
-// Alternativamente
+
+/**** Alternativamente ****/
+
 app.obj('models/wolf').as('jorge').load()
 /*
    ...
