@@ -6,5 +6,6 @@
   * [Shader próprio](https://github.com/zerodois/webgl/wiki/Shader)
   * [Iteração e câmera](https://github.com/zerodois/webgl/wiki/Iteração-e-câmera)
   * [Objeto articulado](https://github.com/zerodois/webgl/wiki/Objeto-articulado)
+  * [Funcionalidades extras](https://github.com/zerodois/webgl/wiki/Funcionalidades-extras)
 * [Código](https://github.com/zerodois/webgl/wiki/Biblioteca)
 * [Referências](https://github.com/zerodois/webgl/wiki/Referências)
