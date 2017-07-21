@@ -6,6 +6,8 @@ Um dos objetos carregados via modelo é a bruxinha simpática personagem do jogo
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/zerodois/webgl/master/docs/prints/texture.jpg" align="center"><br>
+</p>
+<p align="center">
   <img src="https://raw.githubusercontent.com/zerodois/webgl/master/docs/prints/print_campo.png" align="center">
   <br><i>Texturas obrigatórias aplicadas ao projeto</i>
 </p>
