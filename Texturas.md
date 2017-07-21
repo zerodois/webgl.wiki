@@ -5,7 +5,7 @@ Como mencionado anteriormente, o objeto simples contido neste projeto é o piso.
 Um dos objetos carregados via modelo é a bruxinha simpática personagem do jogo. Ela é controlada a partir dos comandos do jogador e possui a importante tarefa de apanhar o pomo de ouro. Na imagem abaixo, você pode conferir o resultado da aplicação de textura nos dois objetos citados. Pois é, very cute :heart_eyes:
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/zerodois/webgl/master/docs/prints/texture.jpg" align="center">
+  <img src="https://raw.githubusercontent.com/zerodois/webgl/master/docs/prints/texture.jpg" align="center"><br>
   <img src="https://raw.githubusercontent.com/zerodois/webgl/master/docs/prints/print_campo.png" align="center">
   <br><i>Texturas obrigatórias aplicadas ao projeto</i>
 </p>
