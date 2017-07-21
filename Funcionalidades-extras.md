@@ -1,0 +1,4 @@
+Além das funcionalidades requisitadas pela disciplina, foram implementadas diversas funcionalidades extras:
+   * Cálculo de colisão: Foram efetuados cálculos de colisão da personagem principal com o pomo, para que o jogo pudesse ser finalizado quando o objetivo fosse atingido. Além disso, também foi realizado um cálculo de colisão com o estádio, para que o jogador não ultrapasse os limites por ele estabelecidos. Passo similar também foi aplicado ao pomo de ouro, para que sempre seja possível capturá-lo.
+   * Manipulação de sons: Foram inseridos no jogo em diversos momentos, efeitos sonoros e trilha sonora com a expectativa do aumentar a imersão do usuário no jogo.
+   * Tela de carregamento do jogo, provendo ao usuário um feedback quanto ao download dos conteúdos utilizados no game.
