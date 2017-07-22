@@ -8,5 +8,5 @@
   * [Objeto articulado](https://github.com/zerodois/webgl/wiki/Objeto-articulado)
   * [Funcionalidades extras](https://github.com/zerodois/webgl/wiki/Funcionalidades-extras)
 * [Desenvolvimento](https://github.com/zerodois/webgl/wiki/Descri%C3%A7%C3%A3o-do-desenvolvimento)
-* [Código](https://github.com/zerodois/webgl/wiki/Biblioteca)
+* [Código](https://github.com/zerodois/webgl/wiki/Biblioteca-auxiliar)
 * [Referências](https://github.com/zerodois/webgl/wiki/Referências)
