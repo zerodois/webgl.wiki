@@ -24,4 +24,4 @@ Para controle do voo são utilizadas as teclas ESPAÇO e C, respectivamente para
  * 4 sons distintos: Música de vitória e ambiente (trilha sonora de Harry Potter), além do som do pomo de ouro e do vento;
  * 8 objetos na cena: mão e vassoura controladas pelo player, a bruxa da plateia e seu patrono, o estádio, o pomo de ouro, o chão e a varinha de ajuda, sendo o chão um objeto simples;
  * 2 objetos animados: O pomo de ouro e a mão controlada pelo jogador;
- * Colisões calculadas: Mão com pomo de ouro, para conclusão do game e do jogador com o estádio, para limitar a área de voo para personagem
+ * Colisões calculadas: Mão com pomo de ouro, para a conclusão do game, e do jogador com o estádio, para limitar a área de voo para personagem
