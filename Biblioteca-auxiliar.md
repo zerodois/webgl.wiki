@@ -1,4 +1,4 @@
-No decorrer do projeto, para uma melhor organização do código e eficiência durante o coding, foi desenvolvida uma minibiblioteca javascript para auxiliar a construção do jogo como um todo. O compartamento dessa biblioteca é descrito a seguir:
+No decorrer do projeto, para uma melhor organização do código e eficiência durante o coding, foi desenvolvida uma minibiblioteca javascript para auxiliar a construção do jogo como um todo. O comportamento dessa biblioteca é descrito a seguir:
 
 ### Lazy loaders
 Para carregar modelos a partir de objetos, foi desenvolvido um método que pode ser encadeado de forma a trazer mais significado semântico ao código. Dessa forma, para carregar um modelo utiliza-se o método `extensão(nomedomodelo)`, ou seja, para carregar um modelo a partir de um objeto, utiliza-se `app.obj('wolf').load()`, que carrega o modelo `wolf.obj`, adicionando-o na cena. Para realizar interações entre e depois o carregamento, existe o encadeamento de funções lineares. Não há ordem para realizar o encadeamento, e os possíveis encadeamentos são os seguintes:
