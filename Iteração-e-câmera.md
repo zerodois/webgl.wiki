@@ -4,5 +4,5 @@ Abaixo você pode conferir um trecho de gameplay exemplificando a jogabilidade m
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/zerodois/webgl/master/docs/prints/gameplay.gif" align="center"><br>
-  <i>Futuro Gif, exibindo gameplay no jogo</i>
+  <i>Gameplay no jogo</i>
 </p>
