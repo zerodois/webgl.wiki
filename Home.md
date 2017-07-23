@@ -21,18 +21,18 @@ Para controle do voo são utilizadas as teclas ESPAÇO e C, respectivamente para
 
 ## Cheats
 Há um sistema de códigos especiais para a liberação e/ou alteração de recursos no game. Os códigos podem ser digitados ao pressionar Enter na tela de pausa do game, e os existentes atualmente são:
-  * super sprint: deixa a velocidade da corrida (ativada com o Shift) muito maior
-  * normal sprint: desativa o super sprint
-  * stop snitch: desativa a movimentação do pomo de ouro
-  * play snitch: reativa a movimentação do pomo
+  * super sprint: deixa a velocidade da corrida (ativada com o Shift) muito maior;
+  * normal sprint: desativa o super sprint;
+  * stop snitch: desativa a movimentação do pomo de ouro;
+  * play snitch: reativa a movimentação do pomo;
   * enable wand: habilita uma varinha de ajuda no canto direito superior da tela que aponta para onde o pomo está no momento (recomendado, pois embora seja bem divertido perseguir o pomo a tarefa de encontrá-lo antes disso pode se tornar bem demorada e frustrante, já que é bem pequeno e rápido)
-  * disable wand: desabilita a varinha de ajuda
-  * enable lights: ativa algumas luzes que ficam em volta do patrono se movendo aleatoriamente, apenas para efeito visual, desativadas por padrão pois exigem um processamento gráfico mais alto
-  * reset: desabilita todos os cheats ativos (com exceção do enable lights)
+  * disable wand: desabilita a varinha de ajuda;
+  * enable lights: ativa algumas luzes que ficam em volta do patrono se movendo aleatoriamente, apenas para efeito visual, desativadas por padrão pois exigem um processamento gráfico mais alto;
+  * reset: desabilita todos os cheats ativos (com exceção do enable lights).
 
 ## Recursos utilizados
  * 4 texturas totais: uma utilizada na bruxinha da plateia, uma no estádio, outra na varinha de ajuda (ativada via cheat) e a última no chão, sendo a textura do estádio várias imagens mapeadas via .mtl;
  * 4 sons distintos: Música de vitória e ambiente (trilha sonora de Harry Potter), além do som do pomo de ouro e do vento;
  * 8 objetos na cena: mão e vassoura controladas pelo player, a bruxa da plateia e seu patrono, o estádio, o pomo de ouro, o chão e a varinha de ajuda, sendo o chão um objeto simples;
  * 2 objetos animados: O pomo de ouro e a mão controlada pelo jogador;
- * Colisões calculadas: Mão com pomo de ouro, para a conclusão do game, e do jogador com o estádio, para limitar a área de voo para personagem
+ * Colisões calculadas: Mão com pomo de ouro, para a conclusão do game, e do jogador com o estádio, para limitar a área de voo para personagem.
