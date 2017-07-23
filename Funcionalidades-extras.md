@@ -1,5 +1,6 @@
 Além das funcionalidades requisitadas pela disciplina, foram implementadas diversas funcionalidades extras:
    * Cálculo de colisão: Foram efetuados cálculos de colisão da personagem principal com o pomo, para que o jogo pudesse ser finalizado quando o objetivo fosse atingido. Além disso, também foi realizado um cálculo de colisão com o estádio, para que o jogador não ultrapasse os limites por ele estabelecidos. Passo similar também foi aplicado ao pomo de ouro, para que sempre seja possível capturá-lo.
    * Manipulação de sons: Foram inseridos no jogo em diversos momentos efeitos sonoros e trilha sonora com a expectativa do aumentar a imersão do usuário no jogo. Foram ainda criadas funções para realização de fading ao aumentar e diminuir o volume do som do vento batendo no jogador conforme sua movimentação.
+   * Cheats: Foi implementado um sistema de códigos especiais para a liberação de funcionalidades extras no game e/ou modificação no funcionamento de recursos pré-existentes, descritos na tela inicial.
    * Tela de carregamento do jogo, provendo ao usuário um feedback quanto ao download dos conteúdos utilizados no game.
    * Foram utilizados mais recursos que os pedidos (número de objs, texturas, etc), como descrito na página inicial da Wiki.
