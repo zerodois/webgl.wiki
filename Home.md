@@ -25,7 +25,7 @@ Há um sistema de códigos especiais para a liberação e/ou alteração de recu
   * normal sprint: desativa o super sprint;
   * stop snitch: desativa a movimentação do pomo de ouro;
   * play snitch: reativa a movimentação do pomo;
-  * enable wand: habilita uma varinha de ajuda no canto direito superior da tela que aponta para onde o pomo está no momento (recomendado, pois embora seja bem divertido perseguir o pomo a tarefa de encontrá-lo antes disso pode se tornar bem demorada e frustrante, já que é bem pequeno e rápido)
+  * enable wand: habilita uma varinha de ajuda no canto direito superior da tela que aponta para onde o pomo está no momento (recomendado, pois embora seja bem divertido perseguir o pomo a tarefa de encontrá-lo antes disso pode se tornar bem demorada e frustrante, já que é bem pequeno e rápido);
   * disable wand: desabilita a varinha de ajuda;
   * enable lights: ativa algumas luzes que ficam em volta do patrono se movendo aleatoriamente, apenas para efeito visual, desativadas por padrão pois exigem um processamento gráfico mais alto;
   * reset: desabilita todos os cheats ativos (com exceção do enable lights).
